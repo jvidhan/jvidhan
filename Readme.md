@@ -1,3 +1,3 @@
 
 
-macOS kernel security researcher.
+macOS security researcher.
